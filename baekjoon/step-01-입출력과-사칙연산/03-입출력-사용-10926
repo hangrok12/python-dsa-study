@@ -1,0 +1,4 @@
+name = input()
+
+if name == "joonas" or name == "baekjoon"
+  print(name + "??!")
