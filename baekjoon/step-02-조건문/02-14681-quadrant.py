@@ -1,3 +1,4 @@
+#26.12.10
 x = int(input())
 y = int(input())
 
