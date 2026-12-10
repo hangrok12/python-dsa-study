@@ -1,3 +1,4 @@
+#26.12.09
 num1 = int(input())
 num2 = input()
 
